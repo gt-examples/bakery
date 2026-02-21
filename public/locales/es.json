@@ -1,0 +1,532 @@
+{
+  "00bf90493c538d55": {
+    "c": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. No es una panadería ni un servicio real.",
+    "i": 1,
+    "t": "p"
+  },
+  "0340e2ba817d78b0": {
+    "c": "4. Agregar ingredientes",
+    "i": 1,
+    "t": "h3"
+  },
+  "0585e3c21cbd861c": [
+    {
+      "c": "Pasteles personalizados",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Diseña tu pastel perfecto. Elige el tamaño, sabor, glaseado y coberturas, y lo hornearemos fresco para ti.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "19b1f219ecb27583": {
+    "c": "Recogida estimada: 3 días a partir de hoy",
+    "i": 1,
+    "t": "div"
+  },
+  "1e3fcb14fe0e5013": {
+    "c": {
+      "d": {
+        "b": {
+          "many": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " de elementos"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "other": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " de elementos"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "plural": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " de elementos"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "singular": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " elemento"
+            ],
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "p"
+      },
+      "i": 2,
+      "t": "Plural"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "3004cd35cb84331d": {
+    "c": "Tu Pastel Personalizado",
+    "i": 1,
+    "t": "h3"
+  },
+  "33cb5810c5271af1": "Pedido Realizado",
+  "3cc19cafd8e4a0b2": [
+    {
+      "c": "Encuéntranos",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        "742 Baker Street",
+        {
+          "i": 3,
+          "t": "br"
+        },
+        "San Francisco, CA 94110"
+      ],
+      "i": 2,
+      "t": "p"
+    },
+    {
+      "c": "Teléfono: (415) 555-0142",
+      "i": 4,
+      "t": "p"
+    }
+  ],
+  "460608adde8d542e": [
+    {
+      "c": [
+        {
+          "c": {
+            "i": 3,
+            "k": "_gt_n_3",
+            "v": "n"
+          },
+          "i": 2,
+          "t": "div"
+        },
+        {
+          "c": "Calorías",
+          "i": 4,
+          "t": "div"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 7,
+              "k": "_gt_n_7",
+              "v": "n"
+            },
+            "g"
+          ],
+          "i": 6,
+          "t": "div"
+        },
+        {
+          "c": "Grasas",
+          "i": 8,
+          "t": "div"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 11,
+              "k": "_gt_n_11",
+              "v": "n"
+            },
+            "g"
+          ],
+          "i": 10,
+          "t": "div"
+        },
+        {
+          "c": "Carbohidratos",
+          "i": 12,
+          "t": "div"
+        }
+      ],
+      "i": 9,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 15,
+              "k": "_gt_n_15",
+              "v": "n"
+            },
+            "g"
+          ],
+          "i": 14,
+          "t": "div"
+        },
+        {
+          "c": "Proteínas",
+          "i": 16,
+          "t": "div"
+        }
+      ],
+      "i": 13,
+      "t": "div"
+    }
+  ],
+  "4f94e7beb32bcd47": {
+    "c": "Total",
+    "i": 1,
+    "t": "span"
+  },
+  "5d67a7f68d15df67": {
+    "c": {
+      "d": {
+        "b": {
+          "completed": {
+            "c": "Completado",
+            "i": 3,
+            "t": "C3"
+          },
+          "pending": {
+            "c": "Pendiente",
+            "i": 3,
+            "t": "C3"
+          },
+          "picked-up": {
+            "c": "Recogido",
+            "i": 3,
+            "t": "C3"
+          },
+          "ready": {
+            "c": "Listo para Recoger",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "5e42f4201ee2a96e": {
+    "c": "También te podría interesar",
+    "i": 1,
+    "t": "h2"
+  },
+  "684774ad2cd4aa91": [
+    {
+      "c": "La Petite Boulangerie",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Panes artesanales, pasteles y tartas elaborados con amor desde 2018.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "69b9dfa812d456ce": {
+    "c": {
+      "d": {
+        "b": {
+          "dairy-free": {
+            "c": "Sin lácteos",
+            "i": 3,
+            "t": "C3"
+          },
+          "gluten-free": {
+            "c": "Sin Gluten",
+            "i": 3,
+            "t": "C3"
+          },
+          "nut-free": {
+            "c": "Sin frutos secos",
+            "i": 3,
+            "t": "C3"
+          },
+          "vegan": {
+            "c": "Vegano",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "6b290346ed109960": [
+    {
+      "c": "Horneado Fresco Cada Mañana",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Panes artesanales, pasteles hojaldrados y tartas personalizadas elaborados con técnicas tradicionales y los mejores ingredientes.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "73a345c95e3be553": "Volver al menú",
+  "7747e8f401740a46": [
+    {
+      "c": "Nuestro Menú",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Explora nuestra selección de productos horneados frescos, elaborados diariamente con esmero.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "79038c637353def4": "Hacer pedido personalizado",
+  "83d254392ab21bd8": {
+    "c": "2. Elige tu variante",
+    "i": 1,
+    "t": "h3"
+  },
+  "85f6b7bcc0b5ab7e": {
+    "c": "Especiales de hoy",
+    "i": 1,
+    "t": "h2"
+  },
+  "8b765efe9cfea593": [
+    {
+      "c": "Recursos",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        {
+          "c": {
+            "c": "King Arthur Baking",
+            "i": 4,
+            "t": "a"
+          },
+          "i": 3,
+          "t": "li"
+        },
+        {
+          "c": {
+            "c": "Bread Bakers Guild of America",
+            "i": 6,
+            "t": "a"
+          },
+          "i": 5,
+          "t": "li"
+        },
+        {
+          "c": {
+            "c": "FDA Food Allergen Labeling",
+            "i": 8,
+            "t": "a"
+          },
+          "i": 7,
+          "t": "li"
+        }
+      ],
+      "i": 2,
+      "t": "ul"
+    }
+  ],
+  "92aeaf5b36260296": {
+    "c": "Horario y ubicación",
+    "i": 1,
+    "t": "h2"
+  },
+  "947a0144bec7a6ef": [
+    {
+      "c": "Historial de pedidos",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Consulta tus pedidos recientes y su estado.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "964500d25500abcf": "La Petite Boulangerie",
+  "96f1cc3dc73912c5": {
+    "c": "Ningún producto coincide con los filtros actuales. Intenta ajustar tu selección.",
+    "i": 1,
+    "t": "p"
+  },
+  "a1e1b142ec881693": "La Petite Boulangerie | Traducción general",
+  "b4e788e1cb182bfe": "Explorar Nuestro Menú",
+  "b6ab60ac12739fc3": {
+    "c": "1. Elige tu tamaño",
+    "i": 1,
+    "t": "h3"
+  },
+  "b6bbcdf564bc9358": {
+    "c": "3. Seleccionar Glaseado",
+    "i": 1,
+    "t": "h3"
+  },
+  "b6d82d8d32127ea1": "Panadería artesanal que presenta panes, pasteles, tartas y galletas hechos a mano, con un configurador de pasteles personalizados.",
+  "baf841908f1f50fd": [
+    {
+      "c": "Nuestra Historia",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Fundada en 2018, La Petite Boulangerie comenzó como un pequeño experimento en casa que se convirtió en un referente del barrio. Nuestros panaderos llegan antes del amanecer cada mañana para preparar cada producto desde cero utilizando técnicas tradicionales.",
+      "i": 2,
+      "t": "p"
+    },
+    {
+      "c": "Obtenemos nuestra harina de molinos de piedra locales, usamos masas madre de fermentación natural que hemos cultivado durante años y nunca tomamos atajos. Cada hogaza, cada pastel, cada tarta refleja nuestro compromiso con el arte de la panadería artesanal.",
+      "i": 3,
+      "t": "p"
+    },
+    {
+      "c": "Desde nuestro clásico pan de masa madre hasta nuestras tartas personalizadas de autor, creemos que una gran panadería comienza con ingredientes de calidad, paciencia y un amor genuino por lo que hacemos.",
+      "i": 4,
+      "t": "p"
+    }
+  ],
+  "bf72eaa3b56ae116": "Crea un pastel personalizado",
+  "dcfeddb9040b8a63": [
+    {
+      "c": "Menú",
+      "i": 1,
+      "t": "Link"
+    },
+    {
+      "c": "Pasteles Personalizados",
+      "i": 2,
+      "t": "Link"
+    },
+    {
+      "c": "Historial de Pedidos",
+      "i": 3,
+      "t": "Link"
+    }
+  ],
+  "e1cd9559ebcbd7d6": [
+    {
+      "c": "Desarrollado con",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        "Internacionalizado con ",
+        {
+          "c": "General Translation",
+          "i": 3,
+          "t": "a"
+        },
+        " y Next.js."
+      ],
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "f33bdbd5436a4fb2": [
+    {
+      "c": "Horario de Atención",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "c": "Lunes - Viernes",
+              "i": 4,
+              "t": "span"
+            },
+            {
+              "c": "6:00 AM - 7:00 PM",
+              "i": 5,
+              "t": "span"
+            }
+          ],
+          "i": 3,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Sábado",
+              "i": 7,
+              "t": "span"
+            },
+            {
+              "c": "7:00 AM - 6:00 PM",
+              "i": 8,
+              "t": "span"
+            }
+          ],
+          "i": 6,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Domingo",
+              "i": 10,
+              "t": "span"
+            },
+            {
+              "c": "7:00 AM - 3:00 PM",
+              "i": 11,
+              "t": "span"
+            }
+          ],
+          "i": 9,
+          "t": "div"
+        }
+      ],
+      "i": 2,
+      "t": "div"
+    }
+  ]
+}

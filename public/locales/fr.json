@@ -1,0 +1,532 @@
+{
+  "00bf90493c538d55": {
+    "c": "Ceci est un exemple d'application développée avec General Translation pour illustrer l'internationalisation. Il ne s'agit pas d'une vraie boulangerie ou d'un vrai service.",
+    "i": 1,
+    "t": "p"
+  },
+  "0340e2ba817d78b0": {
+    "c": "4. Ajouter des garnitures",
+    "i": 1,
+    "t": "h3"
+  },
+  "0585e3c21cbd861c": [
+    {
+      "c": "Gâteaux personnalisés",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Concevez le gâteau de vos rêves. Choisissez la taille, le parfum, le glaçage et les garnitures, et nous le préparerons fraîchement pour vous.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "19b1f219ecb27583": {
+    "c": "Retrait estimé : 3 jours à partir d'aujourd'hui",
+    "i": 1,
+    "t": "div"
+  },
+  "1e3fcb14fe0e5013": {
+    "c": {
+      "d": {
+        "b": {
+          "many": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " éléments"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "other": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " éléments"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "plural": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " éléments"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "singular": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " élément"
+            ],
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "p"
+      },
+      "i": 2,
+      "t": "Plural"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "3004cd35cb84331d": {
+    "c": "Votre gâteau personnalisé",
+    "i": 1,
+    "t": "h3"
+  },
+  "33cb5810c5271af1": "Commande passée",
+  "3cc19cafd8e4a0b2": [
+    {
+      "c": "Nous trouver",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        "742 Baker Street",
+        {
+          "i": 3,
+          "t": "br"
+        },
+        "San Francisco, CA 94110"
+      ],
+      "i": 2,
+      "t": "p"
+    },
+    {
+      "c": "Téléphone : (415) 555-0142",
+      "i": 4,
+      "t": "p"
+    }
+  ],
+  "460608adde8d542e": [
+    {
+      "c": [
+        {
+          "c": {
+            "i": 3,
+            "k": "_gt_n_3",
+            "v": "n"
+          },
+          "i": 2,
+          "t": "div"
+        },
+        {
+          "c": "Calories",
+          "i": 4,
+          "t": "div"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 7,
+              "k": "_gt_n_7",
+              "v": "n"
+            },
+            "g"
+          ],
+          "i": 6,
+          "t": "div"
+        },
+        {
+          "c": "Lipides",
+          "i": 8,
+          "t": "div"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 11,
+              "k": "_gt_n_11",
+              "v": "n"
+            },
+            "g"
+          ],
+          "i": 10,
+          "t": "div"
+        },
+        {
+          "c": "Glucides",
+          "i": 12,
+          "t": "div"
+        }
+      ],
+      "i": 9,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 15,
+              "k": "_gt_n_15",
+              "v": "n"
+            },
+            "g"
+          ],
+          "i": 14,
+          "t": "div"
+        },
+        {
+          "c": "Protéines",
+          "i": 16,
+          "t": "div"
+        }
+      ],
+      "i": 13,
+      "t": "div"
+    }
+  ],
+  "4f94e7beb32bcd47": {
+    "c": "Total",
+    "i": 1,
+    "t": "span"
+  },
+  "5d67a7f68d15df67": {
+    "c": {
+      "d": {
+        "b": {
+          "completed": {
+            "c": "Terminé",
+            "i": 3,
+            "t": "C3"
+          },
+          "pending": {
+            "c": "En attente",
+            "i": 3,
+            "t": "C3"
+          },
+          "picked-up": {
+            "c": "Récupéré",
+            "i": 3,
+            "t": "C3"
+          },
+          "ready": {
+            "c": "Prête à être récupérée",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "5e42f4201ee2a96e": {
+    "c": "Vous aimerez peut-être aussi",
+    "i": 1,
+    "t": "h2"
+  },
+  "684774ad2cd4aa91": [
+    {
+      "c": "La Petite Boulangerie",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Pains artisanaux, viennoiseries et gâteaux faits avec amour depuis 2018.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "69b9dfa812d456ce": {
+    "c": {
+      "d": {
+        "b": {
+          "dairy-free": {
+            "c": "Sans lactose",
+            "i": 3,
+            "t": "C3"
+          },
+          "gluten-free": {
+            "c": "Sans gluten",
+            "i": 3,
+            "t": "C3"
+          },
+          "nut-free": {
+            "c": "Sans noix",
+            "i": 3,
+            "t": "C3"
+          },
+          "vegan": {
+            "c": "Végane",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "6b290346ed109960": [
+    {
+      "c": "Fraîchement préparé chaque matin",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Pains artisanaux, viennoiseries feuilletées et gâteaux personnalisés, confectionnés selon des techniques traditionnelles et avec les meilleurs ingrédients.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "73a345c95e3be553": "Retour au menu",
+  "7747e8f401740a46": [
+    {
+      "c": "Notre menu",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Parcourez notre sélection de produits fraîchement préparés, confectionnés chaque jour avec soin.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "79038c637353def4": "Passer une commande sur mesure",
+  "83d254392ab21bd8": {
+    "c": "2. Choisissez votre variante",
+    "i": 1,
+    "t": "h3"
+  },
+  "85f6b7bcc0b5ab7e": {
+    "c": "Spéciaux du jour",
+    "i": 1,
+    "t": "h2"
+  },
+  "8b765efe9cfea593": [
+    {
+      "c": "Ressources",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        {
+          "c": {
+            "c": "King Arthur Baking",
+            "i": 4,
+            "t": "a"
+          },
+          "i": 3,
+          "t": "li"
+        },
+        {
+          "c": {
+            "c": "Bread Bakers Guild of America",
+            "i": 6,
+            "t": "a"
+          },
+          "i": 5,
+          "t": "li"
+        },
+        {
+          "c": {
+            "c": "FDA Food Allergen Labeling",
+            "i": 8,
+            "t": "a"
+          },
+          "i": 7,
+          "t": "li"
+        }
+      ],
+      "i": 2,
+      "t": "ul"
+    }
+  ],
+  "92aeaf5b36260296": {
+    "c": "Horaires & Lieu",
+    "i": 1,
+    "t": "h2"
+  },
+  "947a0144bec7a6ef": [
+    {
+      "c": "Historique des commandes",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Consultez vos commandes récentes et leur statut.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "964500d25500abcf": "La Petite Boulangerie",
+  "96f1cc3dc73912c5": {
+    "c": "Aucun produit ne correspond à vos filtres actuels. Essayez d'ajuster votre sélection.",
+    "i": 1,
+    "t": "p"
+  },
+  "a1e1b142ec881693": "La Petite Boulangerie | Traduction générale",
+  "b4e788e1cb182bfe": "Parcourir notre menu",
+  "b6ab60ac12739fc3": {
+    "c": "1. Choisissez votre taille",
+    "i": 1,
+    "t": "h3"
+  },
+  "b6bbcdf564bc9358": {
+    "c": "3. Choisir le glaçage",
+    "i": 1,
+    "t": "h3"
+  },
+  "b6d82d8d32127ea1": "Boulangerie artisanale proposant des pains, viennoiseries, gâteaux et biscuits faits maison, avec un configurateur de gâteaux personnalisés.",
+  "baf841908f1f50fd": [
+    {
+      "c": "Notre histoire",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Fondée en 2018, La Petite Boulangerie a débuté comme une petite expérience de cuisine avant de devenir une institution de quartier. Nos boulangers arrivent avant l'aube chaque matin pour préparer chaque article de zéro, en utilisant des techniques éprouvées.",
+      "i": 2,
+      "t": "p"
+    },
+    {
+      "c": "Nous nous approvisionnons en farine auprès de moulins à meules locaux, utilisons des levains naturels entretenus depuis des années, et ne prenons jamais de raccourcis. Chaque pain, chaque viennoiserie, chaque gâteau reflète notre engagement envers l'art de la boulangerie artisanale.",
+      "i": 3,
+      "t": "p"
+    },
+    {
+      "c": "De notre sourdough classique à nos gâteaux personnalisés signature, nous croyons que la grande boulangerie commence par de grands ingrédients, de la patience et un amour sincère pour ce que nous faisons.",
+      "i": 4,
+      "t": "p"
+    }
+  ],
+  "bf72eaa3b56ae116": "Créer un gâteau personnalisé",
+  "dcfeddb9040b8a63": [
+    {
+      "c": "Menu",
+      "i": 1,
+      "t": "Link"
+    },
+    {
+      "c": "Gâteaux personnalisés",
+      "i": 2,
+      "t": "Link"
+    },
+    {
+      "c": "Historique des commandes",
+      "i": 3,
+      "t": "Link"
+    }
+  ],
+  "e1cd9559ebcbd7d6": [
+    {
+      "c": "Construit avec",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        "Internationalisé avec ",
+        {
+          "c": "General Translation",
+          "i": 3,
+          "t": "a"
+        },
+        " et Next.js."
+      ],
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "f33bdbd5436a4fb2": [
+    {
+      "c": "Heures d'ouverture",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "c": "Lundi - Vendredi",
+              "i": 4,
+              "t": "span"
+            },
+            {
+              "c": "6h00 - 19h00",
+              "i": 5,
+              "t": "span"
+            }
+          ],
+          "i": 3,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Samedi",
+              "i": 7,
+              "t": "span"
+            },
+            {
+              "c": "7h00 - 18h00",
+              "i": 8,
+              "t": "span"
+            }
+          ],
+          "i": 6,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Dimanche",
+              "i": 10,
+              "t": "span"
+            },
+            {
+              "c": "7h00 - 15h00",
+              "i": 11,
+              "t": "span"
+            }
+          ],
+          "i": 9,
+          "t": "div"
+        }
+      ],
+      "i": 2,
+      "t": "div"
+    }
+  ]
+}

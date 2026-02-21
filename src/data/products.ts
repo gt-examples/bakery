@@ -1,0 +1,273 @@
+export interface Product {
+  slug: string;
+  name: string;
+  description: string;
+  price: number;
+  category: "breads" | "pastries" | "cakes" | "cookies";
+  color: string;
+  ingredients: string[];
+  allergens: string[];
+  dietaryLabels: string[];
+  nutrition: {
+    calories: number;
+    fat: number;
+    carbs: number;
+    protein: number;
+    servingSize: string;
+  };
+}
+
+export const products: Product[] = [
+  // BREADS
+  {
+    slug: "sourdough-loaf",
+    name: "Sourdough Loaf",
+    description: "Naturally leavened with a crisp crust and open crumb. Fermented for 24 hours.",
+    price: 8.50,
+    category: "breads",
+    color: "#C4A882",
+    ingredients: ["Flour", "Water", "Salt", "Sourdough starter"],
+    allergens: ["gluten"],
+    dietaryLabels: ["vegan", "nut-free", "dairy-free"],
+    nutrition: { calories: 250, fat: 1, carbs: 50, protein: 8, servingSize: "100g" },
+  },
+  {
+    slug: "whole-wheat-boule",
+    name: "Whole Wheat Boule",
+    description: "Hearty stone-ground whole wheat bread with a nutty flavor and dense texture.",
+    price: 7.00,
+    category: "breads",
+    color: "#8B7355",
+    ingredients: ["Whole wheat flour", "Water", "Honey", "Yeast", "Salt"],
+    allergens: ["gluten"],
+    dietaryLabels: ["nut-free", "dairy-free"],
+    nutrition: { calories: 220, fat: 2, carbs: 44, protein: 9, servingSize: "100g" },
+  },
+  {
+    slug: "olive-rosemary-focaccia",
+    name: "Olive Rosemary Focaccia",
+    description: "Soft Italian flatbread studded with Kalamata olives and fresh rosemary.",
+    price: 9.00,
+    category: "breads",
+    color: "#A8B88C",
+    ingredients: ["Flour", "Olive oil", "Kalamata olives", "Rosemary", "Salt", "Yeast"],
+    allergens: ["gluten"],
+    dietaryLabels: ["vegan", "nut-free", "dairy-free"],
+    nutrition: { calories: 280, fat: 10, carbs: 38, protein: 6, servingSize: "100g" },
+  },
+  {
+    slug: "rye-bread",
+    name: "Dark Rye Bread",
+    description: "Dense, flavorful rye with caraway seeds and a deep, earthy taste.",
+    price: 7.50,
+    category: "breads",
+    color: "#5C4033",
+    ingredients: ["Rye flour", "Bread flour", "Caraway seeds", "Molasses", "Yeast", "Salt"],
+    allergens: ["gluten"],
+    dietaryLabels: ["vegan", "nut-free", "dairy-free"],
+    nutrition: { calories: 230, fat: 1, carbs: 48, protein: 7, servingSize: "100g" },
+  },
+  {
+    slug: "brioche-loaf",
+    name: "Brioche Loaf",
+    description: "Rich, buttery French bread with a tender crumb and golden crust.",
+    price: 10.00,
+    category: "breads",
+    color: "#E8C872",
+    ingredients: ["Flour", "Butter", "Eggs", "Sugar", "Milk", "Yeast", "Salt"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 340, fat: 14, carbs: 45, protein: 8, servingSize: "100g" },
+  },
+  // PASTRIES
+  {
+    slug: "butter-croissant",
+    name: "Butter Croissant",
+    description: "Flaky, laminated pastry with layer upon layer of golden, buttery dough.",
+    price: 4.50,
+    category: "pastries",
+    color: "#E8D5A3",
+    ingredients: ["Flour", "Butter", "Sugar", "Eggs", "Milk", "Yeast", "Salt"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 310, fat: 18, carbs: 32, protein: 6, servingSize: "80g" },
+  },
+  {
+    slug: "pain-au-chocolat",
+    name: "Pain au Chocolat",
+    description: "Classic French pastry with two bars of dark chocolate wrapped in croissant dough.",
+    price: 5.00,
+    category: "pastries",
+    color: "#6B4423",
+    ingredients: ["Flour", "Butter", "Dark chocolate", "Sugar", "Eggs", "Milk", "Yeast"],
+    allergens: ["gluten", "dairy", "eggs", "soy"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 360, fat: 20, carbs: 38, protein: 7, servingSize: "90g" },
+  },
+  {
+    slug: "almond-danish",
+    name: "Almond Danish",
+    description: "Tender Danish pastry filled with almond cream and topped with sliced almonds.",
+    price: 5.50,
+    category: "pastries",
+    color: "#D4A76A",
+    ingredients: ["Flour", "Butter", "Almond paste", "Almonds", "Sugar", "Eggs", "Cream"],
+    allergens: ["gluten", "dairy", "eggs", "nuts"],
+    dietaryLabels: [],
+    nutrition: { calories: 380, fat: 22, carbs: 40, protein: 8, servingSize: "95g" },
+  },
+  {
+    slug: "cinnamon-roll",
+    name: "Cinnamon Roll",
+    description: "Soft, swirled roll loaded with cinnamon sugar and topped with cream cheese glaze.",
+    price: 4.75,
+    category: "pastries",
+    color: "#C4956A",
+    ingredients: ["Flour", "Butter", "Cinnamon", "Brown sugar", "Cream cheese", "Powdered sugar"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 420, fat: 16, carbs: 62, protein: 6, servingSize: "120g" },
+  },
+  {
+    slug: "fruit-tart",
+    name: "Seasonal Fruit Tart",
+    description: "Crisp pastry shell with vanilla custard and an arrangement of fresh seasonal fruits.",
+    price: 6.50,
+    category: "pastries",
+    color: "#E85D75",
+    ingredients: ["Flour", "Butter", "Eggs", "Vanilla custard", "Seasonal fruits", "Apricot glaze"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 290, fat: 14, carbs: 36, protein: 5, servingSize: "110g" },
+  },
+  // CAKES
+  {
+    slug: "chocolate-ganache-cake",
+    name: "Chocolate Ganache Cake",
+    description: "Three layers of rich chocolate sponge with dark chocolate ganache and a mirror glaze.",
+    price: 42.00,
+    category: "cakes",
+    color: "#3C1F0E",
+    ingredients: ["Flour", "Cocoa", "Butter", "Dark chocolate", "Eggs", "Sugar", "Cream"],
+    allergens: ["gluten", "dairy", "eggs", "soy"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 450, fat: 26, carbs: 52, protein: 6, servingSize: "150g" },
+  },
+  {
+    slug: "vanilla-berry-cake",
+    name: "Vanilla Berry Cake",
+    description: "Light vanilla sponge layered with fresh berries and whipped cream frosting.",
+    price: 38.00,
+    category: "cakes",
+    color: "#F5C6D0",
+    ingredients: ["Flour", "Butter", "Vanilla", "Eggs", "Sugar", "Cream", "Mixed berries"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 380, fat: 18, carbs: 48, protein: 5, servingSize: "150g" },
+  },
+  {
+    slug: "carrot-cake",
+    name: "Carrot Cake",
+    description: "Moist spiced cake with shredded carrots, walnuts, and cream cheese frosting.",
+    price: 36.00,
+    category: "cakes",
+    color: "#D4843E",
+    ingredients: ["Flour", "Carrots", "Walnuts", "Cinnamon", "Cream cheese", "Sugar", "Eggs", "Oil"],
+    allergens: ["gluten", "dairy", "eggs", "nuts"],
+    dietaryLabels: [],
+    nutrition: { calories: 410, fat: 22, carbs: 50, protein: 6, servingSize: "150g" },
+  },
+  {
+    slug: "lemon-drizzle-cake",
+    name: "Lemon Drizzle Cake",
+    description: "Bright, zesty lemon sponge soaked in lemon syrup with a tangy glaze.",
+    price: 32.00,
+    category: "cakes",
+    color: "#F5E6A3",
+    ingredients: ["Flour", "Butter", "Lemons", "Sugar", "Eggs", "Yogurt"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 350, fat: 16, carbs: 46, protein: 5, servingSize: "150g" },
+  },
+  {
+    slug: "red-velvet-cake",
+    name: "Red Velvet Cake",
+    description: "Striking crimson cake with a subtle cocoa flavor and luxurious cream cheese frosting.",
+    price: 40.00,
+    category: "cakes",
+    color: "#B22222",
+    ingredients: ["Flour", "Cocoa", "Buttermilk", "Cream cheese", "Butter", "Eggs", "Sugar"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 420, fat: 20, carbs: 54, protein: 6, servingSize: "150g" },
+  },
+  // COOKIES
+  {
+    slug: "chocolate-chip-cookie",
+    name: "Chocolate Chip Cookie",
+    description: "Classic chewy cookie loaded with dark and milk chocolate chips.",
+    price: 3.00,
+    category: "cookies",
+    color: "#C4956A",
+    ingredients: ["Flour", "Butter", "Chocolate chips", "Brown sugar", "Eggs", "Vanilla"],
+    allergens: ["gluten", "dairy", "eggs", "soy"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 220, fat: 12, carbs: 28, protein: 3, servingSize: "60g" },
+  },
+  {
+    slug: "oatmeal-raisin-cookie",
+    name: "Oatmeal Raisin Cookie",
+    description: "Soft, spiced oatmeal cookie studded with plump raisins and a hint of cinnamon.",
+    price: 3.00,
+    category: "cookies",
+    color: "#A08060",
+    ingredients: ["Oats", "Flour", "Butter", "Raisins", "Brown sugar", "Cinnamon", "Eggs"],
+    allergens: ["gluten", "dairy", "eggs"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 200, fat: 8, carbs: 32, protein: 4, servingSize: "60g" },
+  },
+  {
+    slug: "double-chocolate-brownie",
+    name: "Double Chocolate Brownie",
+    description: "Fudgy, intensely chocolatey brownie with a crackly top and gooey center.",
+    price: 4.00,
+    category: "cookies",
+    color: "#3C1F0E",
+    ingredients: ["Dark chocolate", "Butter", "Sugar", "Eggs", "Flour", "Cocoa"],
+    allergens: ["gluten", "dairy", "eggs", "soy"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 320, fat: 18, carbs: 38, protein: 4, servingSize: "80g" },
+  },
+  {
+    slug: "shortbread",
+    name: "Scottish Shortbread",
+    description: "Buttery, crumbly shortbread made with just three ingredients. Melt-in-your-mouth tender.",
+    price: 3.50,
+    category: "cookies",
+    color: "#E8D5A3",
+    ingredients: ["Butter", "Sugar", "Flour"],
+    allergens: ["gluten", "dairy"],
+    dietaryLabels: ["nut-free"],
+    nutrition: { calories: 190, fat: 10, carbs: 24, protein: 2, servingSize: "50g" },
+  },
+  {
+    slug: "macaron-assortment",
+    name: "Macaron Assortment",
+    description: "Box of six delicate French macarons in rotating seasonal flavors.",
+    price: 15.00,
+    category: "cookies",
+    color: "#F2B5BC",
+    ingredients: ["Almond flour", "Egg whites", "Sugar", "Various fillings"],
+    allergens: ["nuts", "eggs", "dairy"],
+    dietaryLabels: ["gluten-free"],
+    nutrition: { calories: 140, fat: 6, carbs: 20, protein: 3, servingSize: "42g" },
+  },
+];
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug);
+}
+
+export function getProductsByCategory(category: Product["category"]): Product[] {
+  return products.filter((p) => p.category === category);
+}
